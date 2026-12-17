@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+*.log
+products_debug.json
+parse_fail_debug.html
+.env
+venv/

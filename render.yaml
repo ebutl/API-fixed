@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: shopify-checkout-v2
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: DEFAULT_PROXY
+        sync: false
+      - key: PLAYWRIGHT_BROWSERS_PATH
+        value: "0"
